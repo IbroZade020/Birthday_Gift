@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Happy 14th, Aylin</title>
+    <meta name="claude:search"
+        content="A floral birthday page for Aylin turning 14. Visitors open a bouquet, read a friendship note, view a photo gallery, blow out candles and pick wishes from a flower garden. Soft cream, blush, sage and gold.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Karla:wght@400;600&display=swap"
+        rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <main>
+        <section class="hero">
+            <div class="corner tl" data-flower="#e9b4b6"></div>
+            <div class="corner br" data-flower="#a9bc9f"></div>
+            <h1 id="title">Happy 14th Birthday, Aylin!</h1>
+            <p id="hello"></p>
+            <p><button class="btn" id="start">Start the surprise</button></p>
+        </section>
+
+        <section class="band" id="surprise">
+            <h2 id="revealTitle" aria-live="polite">I have flowers for you</h2>
+            <div id="bouquet" class="closed" aria-hidden="true"></div>
+            <button class="btn" id="open">Open the flowers</button>
+        </section>
+
+        <section>
+            <article class="letter reveal">
+                <h2>Dear Aylin,</h2>
+                <div id="note"></div>
+                <p class="serif" id="sign"></p>
+            </article>
+        </section>
+
+        <section class="green">
+            <h2 class="reveal">Pick a gift</h2>
+            <p>Tap a box to open it.</p>
+            <div id="gifts" style="display:flex;justify-content:center;gap:16px;margin:30px auto 18px"></div>
+            <p class="serif" id="giftText" role="status"
+                style="font-size:1.6rem;min-height:1.7em;margin:0 auto;text-align:center"></p>
+        </section>
+
+        <section>
+            <h2 class="reveal">Make a wish, Aylin</h2>
+            <p>Here are 14 candles. Tap to blow them out.</p>
+            <div class="cake reveal">
+                <div class="candles" id="candles"></div>
+                <div class="tier"></div>
+                <div class="tier"></div>
+                <div class="plate"></div>
+            </div>
+            <p class="serif" id="cakeMsg" role="status" style="font-size:1.5rem;min-height:1.7em"></p>
+            <button class="btn" id="blow">Blow out all candles</button>
+        </section>
+
+        <section class="band" style="padding-top:68px;padding-bottom:68px">
+            <h2 class="reveal" style="font-size:clamp(1.85rem,4.5vw,2.8rem)">Wishes for you</h2>
+            <p>Tap a flower to see a wish.</p>
+            <div class="garden reveal" id="garden"></div>
+            <p id="wishText" role="status"></p>
+        </section>
+
+        <section class="green">
+            <div id="finale" class="closed" style="max-width:220px;margin:0 auto 70px" data-flower="#e9b4b6"></div>
+            <h2>You are 14 now!</h2>
+            <p>I hope this year is fun and happy for you. Happy birthday, Aylin!</p>
+            <p><button class="btn" id="replay">Play again</button></p>
+        </section>
+    </main>
+    <script src="./script.js"></script>
+</body>
+
+</html>
